@@ -7,7 +7,8 @@ public:bool isVowel(char c){
 
         int i = n-1;
         while(i>=0 && isVowel(s[i]))i--;
-
-        return s.substr(0,i+1);
+        s.resize(i+1);
+        return s;
+        // return s.substr(0,i+1);
     }
 };
