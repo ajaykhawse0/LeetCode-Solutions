@@ -12,8 +12,8 @@ public:
                     mn=mx;
                     mx=n;
                 }
-                else{
-                    mn = max(mn,n);
+                else if(n>mn){
+                    mn = n;
                 }
             }
         }
